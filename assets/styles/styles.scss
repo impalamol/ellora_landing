@@ -7,8 +7,6 @@
         img {
             -o-object-fit: cover;
             object-fit: cover;
-            border-radius: $cardRadius / 2;
-            filter: grayscale(1);
             transition: all 0.6s linear;
         }
         &.swiper-slide-thumb-active {
@@ -47,15 +45,17 @@ header {
 
     .logo {
         @extend .flex-center;
-        $wh: 9.375rem;
+        $wh: 7.5rem;
         width: $wh;
         height: $wh;
         background-color: $white;
         border: $commonBorder;
         padding: $commonUnit / 2;
-        // margin: auto;
+        margin: auto;
         border-radius: 50%;
-        box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+        box-shadow:
+            rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+            rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
     }
 }
 // Hero
@@ -149,152 +149,359 @@ header {
         }
     }
 }
+// Services
 .services {
-    .serviceThumbs {
+    position: relative;
+    overflow: hidden;
+
+    &::after {
+        background: url(../media/service-bg.jpg) no-repeat center/cover fixed;
+        position: absolute;
+        inset: 0;
+        content: "";
+        opacity: 0.3;
+        z-index: 1;
+    }
+
+    .swiper-wrapper {
+        height: 100% !important;
+    }
+
+    .serviceSwiper {
+        height: 100% !important;
+
         .swiper-slide {
-            height: auto !important;
+            height: 100% !important;
+        }
+    }
 
-            .serviceUser {
-                background-color: $white;
-                @extend .flex-center-start;
-                gap: $commonUnit / 2;
-                padding: $commonUnit;
-                border: $commonBorder;
-                border-radius: $cardRadius / 2;
-                overflow: hidden;
-                cursor: pointer;
+    .thumbContainer {
+        @extend .flex-center;
+        gap: $commonUnit / 4;
+        height: 100%;
+    }
 
-                img {
-                    border: 0.125rem dashed $border !important;
-                    padding: $commonUnit / 4;
-                }
-                .userInfo {
-                    @extend .flex-start;
-                    flex-direction: column;
-                    h6,
-                    small {
-                        line-height: normal;
-                    }
-                    h6 {
-                        font-size: $xLarge;
-                        -webkit-line-clamp: 1;
-                        line-clamp: 1;
-                        display: -webkit-box;
-                        -webkit-box-orient: vertical;
-                        overflow: hidden;
-                        text-overflow: ellipsis;
-                        color: $dark;
-                        margin-bottom: 0;
-                    }
-                    small {
-                        font-size: $medium;
-                        color: $gray;
-                    }
-                }
+    h3 {
+        writing-mode: vertical-rl;
+        transform: rotate(180deg);
+        margin: 0;
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+
+    .serviceThumb {
+        width: 100%;
+        height: 25rem;
+
+        figure {
+            max-width: 600px;
+            height: 100%;
+            margin: 0 auto;
+            overflow: hidden;
+            position: relative;
+            border-radius: $cardRadius;
+
+            img {
+                width: 100% !important;
+                height: 100% !important;
+                object-fit: cover;
+                display: block;
+                border-radius: $cardRadius;
+                border: 0.625rem solid $white;
             }
-            &.swiper-slide-thumb-active,
-            &:hover {
-                .serviceUser {
-                    background-color: $dark;
 
-                    img {
-                        border: $commonBorder;
-                    }
-                    .userInfo {
-                        h6 {
-                            color: $white;
-                        }
-                        small {
-                            color: $secondary;
-                        }
-                    }
-                }
+            .btn {
+                @extend .flex-center;
+                $wh: 3.75rem;
+                width: $wh;
+                height: $wh;
+                position: absolute;
+                bottom: $commonUnit;
+                right: $commonUnit;
+                border-radius: 50%;
             }
         }
     }
-    .serviceSwiper {
+
+    .serviceThumbs {
         height: 100% !important;
+
         .swiper-wrapper {
-            height: 100% !important;
+            justify-content: center;
+            align-items: center;
         }
+
         .swiper-slide {
-            opacity: 0;
-            height: 100% !important;
-            transition: opacity 0.5s ease-in-out;
+            height: auto !important;
+        }
 
-            .serviceCard {
-                background: $dark;
-                padding: $commonUnit * 2;
-                border: $commonBorder;
-                border-radius: $cardRadius;
-                height: 100%;
+        .serviceCard {
+            @extend .flex-center-end;
+            gap: $commonUnit / 2;
+            cursor: pointer;
+            opacity: 0.35;
+            transition: all 0.3s ease;
+
+            h4 {
+                font-size: $h2;
+                margin: 0;
+                text-align: right;
+                color: $dark;
+            }
+
+            i {
+                font-size: $h3;
+            }
+        }
+
+        .swiper-slide-thumb-active .serviceCard,
+        .swiper-slide:hover .serviceCard {
+            opacity: 1;
+        }
+    }
+}
+
+// Projects
+.projects {
+    &::after {
+        background: url(../media/projects-bg.jpg) no-repeat center/cover fixed;
+        position: absolute;
+        inset: 0;
+        content: "";
+        z-index: 1;
+        width: 100%;
+        height: 75%;
+    }
+    .projectCard {
+        background-color: $white;
+        background: rgba($color: $white, $alpha: 0.05);
+        -webkit-backdrop-filter: blur(0.5rem);
+        backdrop-filter: blur(0.5rem);
+        height: 100%;
+        padding: $commonUnit / 2;
+        border: 1px solid rgba($color: $dark, $alpha: 0.06);
+        border-radius: $cardRadius;
+        cursor: pointer;
+
+        figure {
+            border-radius: $cardRadius;
+            overflow: hidden;
+
+            img {
                 width: 100%;
-                margin-left: auto;
+                height: 21.875rem;
+                -o-object-fit: cover;
+                object-fit: cover;
+                transition: all 0.8s ease;
+            }
+        }
+        .projectInfo {
+            padding: $commonUnit / 2;
+            h3 {
+                font-size: $xLarge;
+                text-align: center;
+            }
+        }
+        &:hover figure img {
+            transform: scale(1.3);
+        }
+    }
+}
 
-                .rating {
-                    font-size: $xLarge;
-                    color: $secondary;
-                    margin-bottom: $commonUnit;
-                }
-                h4 {
-                    font-size: $h5;
-                    font-weight: 800;
-                    color: $white;
-                    margin-bottom: $commonUnit / 2;
-                }
-                p {
-                    font-size: $large;
-                    color: $white;
-                }
+// Stats
+.stats {
+    .statCard {
+        background-color: $white;
+        @extend .flex-center;
+        flex-direction: column;
+        gap: $commonUnit / 2;
 
-                hr {
-                    border-top-color: rgba($color: $white, $alpha: 0.2);
-                    opacity: 1;
-                    margin: $commonUnit 0;
-                }
-                .serviceFooter {
-                    @extend .flex-center-between;
-                    flex-wrap: nowrap;
-                    gap: $commonUnit;
+        .statContent {
+            text-align: center;
 
-                    .user {
-                        @extend .flex-start;
-                        gap: $commonUnit / 2;
-                        img {
-                            border: 0.125rem dashed $white;
-                            padding: $commonUnit / 4;
-                        }
-                        .userInfo {
-                            @extend .flex-start;
-                            flex-direction: column;
-                            h6 {
-                                font-size: $h6;
-                                font-weight: 700;
-                                color: $white;
-                                margin-bottom: 0;
-                            }
-                            small {
-                                font-size: $medium;
-                                font-weight: 600;
-                                color: $white;
-                            }
-                        }
-                    }
-                    a {
-                        font-size: $medium;
-                        white-space: nowrap;
-                        color: $dark;
-                        background-color: $secondary;
-                        padding: $commonUnit / 2;
-                        border-radius: $cardRadius / 3;
-                        &:hover {
-                            background-color: $tertiary;
-                            color: $white;
-                        }
-                    }
+            h3 {
+                font-size: $h1 * 2;
+                font-weight: 900;
+                letter-spacing: -0.1875rem;
+                color: $dark;
+                margin: 0;
+
+                font-variant-numeric: tabular-nums;
+                min-width: 5ch;
+                display: inline-block;
+
+                &::after {
+                    content: "+";
                 }
             }
-            &.swiper-slide.swiper-slide-active {
+
+            p {
+                font-size: $large;
+                font-weight: 600;
+                color: $gray;
+                margin: 0;
+            }
+        }
+    }
+}
+
+.brands {
+    .pgHeader .pgTitle {
+        h6 {
+            margin-bottom: $commonUnit;
+        }
+        h2 {
+            font-weight: 900;
+            line-height: 1;
+            background: url("../media/brands-bg.jpg") no-repeat center;
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: transparent;
+            max-width: 61.25rem;
+            animation: moveBg 18s linear 0.001s forwards infinite;
+        }
+    }
+    @keyframes moveBg {
+        0% {
+            background-position: 0% center;
+        }
+        50% {
+            background-position: 100% center;
+        }
+        100% {
+            background-position: 0% center;
+        }
+    }
+    // Collaboration Card
+    .collaborationCard {
+        background-color: $white;
+        padding: $commonUnit / 2;
+        border: $commonBorder;
+        border-radius: $cardRadius / 2;
+        aspect-ratio: 1 / 1;
+        min-height: 10rem;
+        @extend .flex-center;
+
+        img {
+            max-width: 70% !important;
+            object-fit: contain;
+            display: block;
+            margin: auto;
+        }
+    }
+}
+
+// Contact
+.contact {
+    background-color: $dark !important;
+    &::after {
+        background: url(../media/contact-bg.jpg) no-repeat center/cover fixed;
+        position: absolute;
+        inset: 0;
+        content: "";
+        z-index: 1;
+        width: 100%;
+        height: 100%;
+        opacity: 0.2;
+    }
+    .officeAddress {
+        @extend .flex-start;
+        flex-direction: column;
+        margin-bottom: $commonUnit * 6;
+        .addressCard {
+            position: relative;
+            @extend .flex-center-start;
+            gap: $commonUnit;
+            background: $dark url("../media/border.svg") no-repeat center/100% 100%;
+            padding: $commonUnit;
+            width: 100%;
+
+            &:nth-child(odd) {
+                transform: rotate(-1deg);
+                // z-index: 2;
+            }
+            address {
+                flex-grow: 1;
+                h3,
+                p {
+                    color: $white;
+                    margin: 0;
+                }
+                hr {
+                    margin: $commonUnit / 4 0;
+                }
+            }
+            .count {
+                font-size: $xLarge;
+                font-weight: 600;
+                text-align: center;
+                color: $white;
+                @extend .flex-center;
+                padding: $commonUnit / 2;
+                border: 0.0625rem solid $white;
+                border-radius: $cardRadius;
+                min-width: 5rem;
+                min-height: 5rem;
+            }
+            &:nth-child(5n + 1)  .count {
+                background: $red;
+            }
+            &:nth-child(5n + 2)  .count {
+                background: $orange;
+            }
+            &:nth-child(5n + 3)  .count {
+                background: $yellow;
+            }
+            &:nth-child(5n + 4)  .count {
+                background: $green;
+            }
+            &:nth-child(5n + 5)  .count {
+                background: $mint;
+            }
+        }
+    }
+
+    h4 {
+        font-size: $h1;
+        color: $white;
+        margin: 0;
+        max-width: 37.5rem;
+    }
+    .contactChip {
+        @extend .flex-center-end;
+        text-align: right;
+        gap: $commonUnit;
+        .icon {
+            $wh: 3.75rem;
+            width: $wh;
+            height: $wh;
+            border: 1px solid $white;
+            background: $glossy3;
+            @extend .flex-center;
+            border-radius: 50%;
+            i {
+                font-size: $h4;
+                color: $white;
+            }
+        }
+        span {
+            font-size: $h2;
+            font-weight: 600;
+            color: $white;
+            display: inline-block;
+        }
+    }
+    footer {
+        margin-top: $commonUnit * 2;
+        p {
+            text-align: right;
+            color: $white;
+            opacity: 0.4;
+            
+            a {
+                color: $white;
                 opacity: 1 !important;
             }
         }
