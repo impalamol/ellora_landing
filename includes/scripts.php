@@ -58,8 +58,7 @@
 <script>
     var serviceThumbs = new Swiper(".serviceThumbs", {
         direction: "vertical",
-        slidesPerView: 3,
-        spaceBetween: 15,
+        spaceBetween: 20,
         watchSlidesProgress: true,
     });
 
@@ -80,6 +79,35 @@
         },
     });
 
+</script>
+<script>
+    (function () {
+        if (typeof Swiper === 'undefined') return;
+        if (!document.querySelector('.projectSwiper')) return;
+
+        new Swiper('.projectSwiper', {
+            autoplay: {
+                delay: 5000,
+            },
+            // loop: true,
+            pagination: {
+                el: ".swiper-pagination",
+                dynamicBullets: true,
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+            slidesPerView: "auto",
+            spaceBetween: 24,
+            pagination: { el: '.swiper-pagination', clickable: true },
+            breakpoints: {
+                576: { slidesPerView: 1.2 },
+                768: { slidesPerView: 2.2 },
+                992: { slidesPerView: 3.2 }
+            }
+        });
+    })();
 </script>
 <script>
     var a = 0;
