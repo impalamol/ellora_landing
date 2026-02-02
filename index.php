@@ -59,13 +59,12 @@ $currentPage = 'home';
                             <div class="swiper-wrapper">
                                 <div class="swiper-slide">
                                     <div class="thumbContainer">
-                                        <h3>Industrial</h3>
+                                        <h3 class="verticalText">Industrial</h3>
                                         <div class="serviceThumb">
                                             <figure>
                                                 <img src="https://images.pexels.com/photos/466685/pexels-photo-466685.jpeg"
                                                     alt="">
-                                                <a href="#" class="btn btn-primary" data-bs-toggle="modal"
-                                                    data-bs-target="#serviceModal">
+                                                <a href="services" class="btn btn-light">
                                                     <i class="ph-duotone ph-arrow-up-right"></i> </a>
                                             </figure>
                                         </div>
@@ -73,13 +72,12 @@ $currentPage = 'home';
                                 </div>
                                 <div class="swiper-slide">
                                     <div class="thumbContainer">
-                                        <h3>Commercial</h3>
+                                        <h3 class="verticalText">Commercial</h3>
                                         <div class="serviceThumb">
                                             <figure>
                                                 <img src="https://images.pexels.com/photos/351264/pexels-photo-351264.jpeg"
                                                     alt="">
-                                                <a href="#" class="btn btn-primary" data-bs-toggle="modal"
-                                                    data-bs-target="#serviceModal">
+                                                <a href="services" class="btn btn-light">
                                                     <i class="ph-duotone ph-arrow-up-right"></i> </a>
                                             </figure>
                                         </div>
@@ -87,13 +85,12 @@ $currentPage = 'home';
                                 </div>
                                 <div class="swiper-slide">
                                     <div class="thumbContainer">
-                                        <h3>Infrastructure</h3>
+                                        <h3 class="verticalText">Infrastructure</h3>
                                         <div class="serviceThumb">
                                             <figure>
                                                 <img src="https://images.pexels.com/photos/17586112/pexels-photo-17586112.jpeg"
                                                     alt="">
-                                                <a href="#" class="btn btn-primary" data-bs-toggle="modal"
-                                                    data-bs-target="#serviceModal">
+                                                <a href="services" class="btn btn-light">
                                                     <i class="ph-duotone ph-arrow-up-right"></i> </a>
                                             </figure>
                                         </div>
@@ -101,13 +98,12 @@ $currentPage = 'home';
                                 </div>
                                 <div class="swiper-slide">
                                     <div class="thumbContainer">
-                                        <h3>Interior</h3>
+                                        <h3 class="verticalText">Interior</h3>
                                         <div class="serviceThumb">
                                             <figure>
                                                 <img src="https://images.pexels.com/photos/33897809/pexels-photo-33897809.jpeg"
                                                     alt="">
-                                                <a href="#" class="btn btn-primary" data-bs-toggle="modal"
-                                                    data-bs-target="#serviceModal">
+                                                <a href="services" class="btn btn-light">
                                                     <i class="ph-duotone ph-arrow-up-right"></i> </a>
                                             </figure>
                                         </div>
@@ -150,7 +146,7 @@ $currentPage = 'home';
                 </div>
             </div>
         </section>
-        <section class="projects">
+        <section class="projects bg">
             <div class="container">
                 <div class="row">
                     <div class="pgHeader darkSection">
@@ -165,7 +161,7 @@ $currentPage = 'home';
                     <div class="swiper projectSwiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <div class="projectCard">
+                                <div class="projectCard" data-bs-toggle="modal" data-bs-target="#projectModal">
                                     <figure> <img src="https://images.pexels.com/photos/466685/pexels-photo-466685.jpeg"
                                             alt="Sula Wineyards<"></figure>
                                     <div class="projectInfo">
@@ -174,7 +170,7 @@ $currentPage = 'home';
                                 </div>
                             </div>
                             <div class="swiper-slide">
-                                <div class="projectCard">
+                                <div class="projectCard" data-bs-toggle="modal" data-bs-target="#projectModal">
                                     <figure> <img src="https://images.pexels.com/photos/351264/pexels-photo-351264.jpeg"
                                             alt="">
                                     </figure>
@@ -184,7 +180,7 @@ $currentPage = 'home';
                                 </div>
                             </div>
                             <div class="swiper-slide">
-                                <div class="projectCard">
+                                <div class="projectCard" data-bs-toggle="modal" data-bs-target="#projectModal">
                                     <figure> <img
                                             src="https://images.pexels.com/photos/17586112/pexels-photo-17586112.jpeg"
                                             alt=""></figure>
@@ -194,7 +190,7 @@ $currentPage = 'home';
                                 </div>
                             </div>
                             <div class="swiper-slide">
-                                <div class="projectCard">
+                                <div class="projectCard" data-bs-toggle="modal" data-bs-target="#projectModal">
                                     <figure> <img
                                             src="https://images.pexels.com/photos/33897809/pexels-photo-33897809.jpeg"
                                             alt=""></figure>
@@ -204,7 +200,7 @@ $currentPage = 'home';
                                 </div>
                             </div>
                             <div class="swiper-slide">
-                                <div class="projectCard">
+                                <div class="projectCard" data-bs-toggle="modal" data-bs-target="#projectModal">
                                     <figure> <img src="https://images.pexels.com/photos/466685/pexels-photo-466685.jpeg"
                                             alt="Sula Wineyards<"></figure>
                                     <div class="projectInfo">
@@ -213,7 +209,7 @@ $currentPage = 'home';
                                 </div>
                             </div>
                             <div class="swiper-slide">
-                                <div class="projectCard">
+                                <div class="projectCard" data-bs-toggle="modal" data-bs-target="#projectModal">
                                     <figure> <img src="https://images.pexels.com/photos/351264/pexels-photo-351264.jpeg"
                                             alt="">
                                     </figure>
@@ -223,7 +219,7 @@ $currentPage = 'home';
                                 </div>
                             </div>
                             <div class="swiper-slide">
-                                <div class="projectCard">
+                                <div class="projectCard" data-bs-toggle="modal" data-bs-target="#projectModal">
                                     <figure> <img
                                             src="https://images.pexels.com/photos/17586112/pexels-photo-17586112.jpeg"
                                             alt=""></figure>
@@ -233,7 +229,7 @@ $currentPage = 'home';
                                 </div>
                             </div>
                             <div class="swiper-slide">
-                                <div class="projectCard">
+                                <div class="projectCard" data-bs-toggle="modal" data-bs-target="#projectModal">
                                     <figure> <img
                                             src="https://images.pexels.com/photos/33897809/pexels-photo-33897809.jpeg"
                                             alt=""></figure>
@@ -243,7 +239,7 @@ $currentPage = 'home';
                                 </div>
                             </div>
                             <div class="swiper-slide">
-                                <div class="projectCard">
+                                <div class="projectCard" data-bs-toggle="modal" data-bs-target="#projectModal">
                                     <figure> <img src="https://images.pexels.com/photos/466685/pexels-photo-466685.jpeg"
                                             alt="Sula Wineyards<"></figure>
                                     <div class="projectInfo">
@@ -252,7 +248,7 @@ $currentPage = 'home';
                                 </div>
                             </div>
                             <div class="swiper-slide">
-                                <div class="projectCard">
+                                <div class="projectCard" data-bs-toggle="modal" data-bs-target="#projectModal">
                                     <figure> <img src="https://images.pexels.com/photos/351264/pexels-photo-351264.jpeg"
                                             alt="">
                                     </figure>
@@ -262,7 +258,7 @@ $currentPage = 'home';
                                 </div>
                             </div>
                             <div class="swiper-slide">
-                                <div class="projectCard">
+                                <div class="projectCard" data-bs-toggle="modal" data-bs-target="#projectModal">
                                     <figure> <img
                                             src="https://images.pexels.com/photos/17586112/pexels-photo-17586112.jpeg"
                                             alt=""></figure>
@@ -272,7 +268,7 @@ $currentPage = 'home';
                                 </div>
                             </div>
                             <div class="swiper-slide">
-                                <div class="projectCard">
+                                <div class="projectCard" data-bs-toggle="modal" data-bs-target="#projectModal">
                                     <figure> <img
                                             src="https://images.pexels.com/photos/33897809/pexels-photo-33897809.jpeg"
                                             alt=""></figure>
@@ -443,7 +439,7 @@ $currentPage = 'home';
                                 <p>Plot No-19, Sector, HAL, NH - Margashirsha at CIDCO</p>
                             </address>
                             <span class="count">
-                                03
+                                05
                             </span>
                         </div>
                     </div>
@@ -457,7 +453,7 @@ $currentPage = 'home';
                             <div class="icon"><i class="ph-duotone ph-phone"></i></div>
                             <span>+91 987 6543 210</span>
                         </a>
-                        <hr/>
+                        <hr />
                         <a href="mailto:info@elloraepc.com" class="contactChip">
                             <div class="icon"><i class="ph-duotone ph-envelope"></i></div>
                             <span>info@elloraepc.com</span>
@@ -468,42 +464,141 @@ $currentPage = 'home';
             <footer>
                 <div class="container">
                     <div class="row">
-                        <p>© 2025 Ellora EPC. All Rights Reserved.</p>
+                        <p>&copy; <span id="year"></span> Ellora EPC. All Rights Reserved.</p>
                         <hr />
                         <p>Designed & Developed by <a href="www.webcipher.co.in">Webcipher Technologies</a></p>
                     </div>
                 </div>
             </footer>
         </section>
-
     </main>
-    <div class="modal fade" id="serviceModal" tabindex="-1" aria-labelledby="serviceModalLabel" aria-hidden="true">
+    <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
         <div class="modal-dialog modal-lg modal-dialog-centered modal-fullscreen">
             <div class="modal-content">
                 <div class="modal-header">
-                    <h1 class="modal-title fs-5" id="serviceModalLabel">Title</h1>
+                    <h1 class="modal-title fs-5" id="projectModalLabel">Project Details</h1>
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body">
-                    <img src="assets/media/gallery/gallery.jpg" alt="Img Title" title="Img Title">
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="modal fade" id="aboutVideo" tabindex="-1" aria-labelledby="aboutVideoLabel" aria-hidden="true">
-        <div class="modal-dialog modal-xl modal-dialog-centered">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="aboutVideoLabel">Video Title</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body p-0">
-                    <div class="ratio ratio-16x9">
-                        <iframe id="youtube-video" src="https://www.youtube.com/embed/dQw4w9WgXcQ"
-                            title="YouTube video player" frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen></iframe>
-                    </div>
+                    <section class="projectDetails">
+                        <div class="container-fluid">
+                            <div class="row">
+                                <div class="pgHeader full centered">
+                                    <div class="pgTitle">
+                                        <h2>Sula Wineyards</h2>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-12 col-lg-8 col-xl-8 col-xxl-8 mx-auto">
+                                        <div class="projectShowcase active">
+                                            <div class="swiper projectGallery">
+                                                <div class="swiper-wrapper">
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project1.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project2.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project3.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project4.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project5.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project6.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project7.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project8.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project9.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project10.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project11.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project12.jpg" alt="Project">
+                                                    </div>
+                                                </div>
+                                                <div class="swiper-button-next"></div>
+                                                <div class="swiper-button-prev"></div>
+                                            </div>
+                                            <div thumbsSlider="" class="swiper projectThumbs">
+                                                <div class="swiper-wrapper">
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project1.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project2.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project3.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project4.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project5.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project6.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project7.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project8.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project9.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project10.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project11.jpg" alt="Project">
+                                                    </div>
+                                                    <div class="swiper-slide">
+                                                        <img src="assets/media/projects/project12.jpg" alt="Project">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row mt-5">
+                                    <div class="col-12 col-lg-8 col-xl-8 col-xxl-8 mx-auto">
+                                        <div class="projectInfo text-center">
+                                            <p>Explore the breadth of our expertise through our diverse portfolio of
+                                                ongoing
+                                                projects.
+                                                Ellora EPC, one of the leading commercial, industrial ,
+                                                and civil contractors in India,
+                                                is currently engaged in a wide range of challenging and rewarding
+                                                initiatives across
+                                                various sectors. As a trusted civil contractor, we are actively
+                                                delivering
+                                                high-quality
+                                                solutions in cities like Mumbai, Pune, Hyderabad, and beyond. Discover
+                                                the
+                                                Ellora EPC
+                                                contracting company difference through our current projects.</p>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                    </section>
                 </div>
             </div>
         </div>

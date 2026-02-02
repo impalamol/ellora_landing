@@ -79,7 +79,7 @@ textarea:not([rows]) {
   justify-content: center;
 }
 
-.flex-center-between, .searchModal .searchResult .resultItem, .searchModal .searchBar {
+.flex-center-between, .searchModal .searchResult .resultItem, .searchModal .searchBar, .pgHeader.spaceBetween {
   display: flex;
   align-items: center;
   justify-content: space-between;

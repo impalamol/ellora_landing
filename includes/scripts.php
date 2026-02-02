@@ -110,6 +110,37 @@
     })();
 </script>
 <script>
+
+    // === Project Thumbs ===
+    const projectThumbs = new Swiper(".projectThumbs", {
+        spaceBetween: 20,
+        slidesPerView: 2,
+        freeMode: true,
+        watchSlidesProgress: true,
+        breakpoints: {
+            0: { slidesPerView: 2 },
+            576: { slidesPerView: 3 },
+            768: { slidesPerView: 4 },
+            992: { slidesPerView: 6 }
+        }
+    });
+
+    // === Project Main ===
+    new Swiper(".projectGallery", {
+        autoplay: {
+            delay: 2500,
+        },
+        loop: true,
+        spaceBetween: 20,
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+        },
+        thumbs: { swiper: projectThumbs },
+    });
+
+</script>
+<script>
     var a = 0;
     $(window).scroll(function () {
         var oTop = $('.counter').offset().top - window.innerHeight;

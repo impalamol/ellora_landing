@@ -449,6 +449,9 @@ section:not(.hero) {
             }
         }
     }
+    &.spaceBetween {
+        @extend .flex-center-between;
+    }
     p {
         margin: 0;
     }
